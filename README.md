@@ -47,7 +47,7 @@ Sample CLI Flow
 3. Connect 'A' → 'NOT1'
 4. Add Output Node 'OUT'
 5. Connect 'NOT1' → 'OUT'
-6 Simulate Output → OUT = false
+6. Simulate Output → OUT = false
 
 🛠 Technologies Used
 Java 17
